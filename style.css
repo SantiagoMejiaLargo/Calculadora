@@ -1,0 +1,141 @@
+body {
+    margin: 100px;
+    background-color: aliceblue;
+}
+
+.container {
+    background-color: black;
+}
+
+.parent {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(9, 1fr);
+    gap: 8px;
+} 
+
+.input-superior {
+    grid-column: span 4 / span 4;
+}
+
+.input-superior input {
+    width: 100%;
+    padding: 30px 60px;
+    padding-right: 5px;
+    background-color: black;
+    color: white;
+    text-align: end;
+    font-size: large;
+    outline: none;    
+    box-shadow: none;            
+    border: none;
+}
+
+.input-inferior {
+    grid-column: span 4 / span 4;
+    grid-row: span 2 / span 2;
+    grid-row-start: 2;
+    gap: 0px;
+}
+
+.input-inferior input {
+    width: 100%;
+    padding: 60px 60px;
+    padding-right: 5px;
+    background-color: black;
+    color: white;
+    text-align: end;
+    font-size: 60px;
+    outline: none;
+    box-shadow: none;
+    border: none;        
+}
+
+.AC {
+    grid-row-start: 4;
+}
+
+.mas-menos {
+    grid-row-start: 4;
+}
+
+.porcent {
+    grid-row-start: 4;
+}
+
+.division {
+    grid-row-start: 4;
+}
+
+.uno {
+    grid-row-start: 5;
+}
+
+.dos {
+    grid-row-start: 5;
+}
+
+.tres {
+    grid-row-start: 5;
+}
+
+.mult {
+    grid-row-start: 5;
+}
+
+.cuatro {
+    grid-row-start: 6;
+}
+
+.cinco {
+    grid-row-start: 6;
+}
+
+.seis {
+    grid-row-start: 6;
+}
+
+.mas {
+    grid-row-start: 6;
+}
+
+.siete {
+    grid-row-start: 7;
+}
+
+.ochco {
+    grid-row-start: 7;
+}
+
+.nueve {
+    grid-row-start: 7;
+}
+
+.menos {
+    grid-row-start: 7;
+}
+
+.cero {
+    grid-row-start: 8;
+}
+
+.C {
+    grid-row-start: 8;
+}
+
+.punto {
+    grid-row-start: 8;
+}
+
+.igual {
+    grid-row-start: 8;
+}
+
+.btn {
+    padding: 40px;
+}
+/* .btn {
+    padding: 10px 15px;
+    border-radius: 50%;
+    cursor: pointer;
+    margin-right: 11px; */
